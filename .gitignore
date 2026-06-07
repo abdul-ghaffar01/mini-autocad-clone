@@ -1,0 +1,10 @@
+build/
+CMakeLists.txt.user
+*.app/
+*.o
+*.obj
+*.moc
+*.rcc
+*.ui
+Makefile
+.DS_Store
