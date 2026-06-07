@@ -2,7 +2,7 @@
 
 A powerful, native 2D CAD application built with modern C++17 and the Qt 6 framework. Designed to run blazingly fast while providing a robust suite of tools for precise geometric drawing, interactive canvas manipulation, and project file management.
 
-![Mini AutoCAD User Interface](screenshot.png)
+![Mini AutoCAD User Interface](real_screenshot.png)
 
 ## Overview
 
